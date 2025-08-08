@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Testing Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Testing Platform</h1>
+        </header>
+        <div class="tabs">
+            <button class="tab-button active" onclick="openTab('summarization')">Check Summarization</button>
+            <button class="tab-button" onclick="openTab('assistants')">Check Assistants</button>
+            <button class="tab-button" onclick="openTab('data')">Analyze Data</button>
+            <button class="tab-button" onclick="openTab('bot')">Check Sample Bot</button>
+        </div>
+        <div id="summarization" class="tab-content active">
+            <div class="configure-button-container">
+                <button class="configure-button" onclick="openConfiguration()">Configure</button>
+            </div>
+            <h2>Check Summarization</h2>
+            <textarea id="summary-text" placeholder="Enter summary text here..."></textarea>
+            <div class="file-input-container">
+                <label for="file-upload" class="file-upload-label">or Add an Attachment</label>
+                <input type="file" id="file-upload">
+            </div>
+            <button class="check-button">Check Summarization</button>
+            <div class="report-container">
+                <h3>Report</h3>
+                <div class="report-content"></div>
+            </div>
+        </div>
+        <div id="assistants" class="tab-content">
+            <h2>Check Assistants</h2>
+            <!-- Content for Check Assistants tab -->
+        </div>
+        <div id="data" class="tab-content">
+            <h2>Analyze Data</h2>
+            <!-- Content for Analyze Data tab -->
+        </div>
+        <div id="bot" class="tab-content">
+            <h2>Check Sample Bot</h2>
+            <!-- Content for Check Sample Bot tab -->
+        </div>
+    </div>
+    <div id="configure-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeConfiguration()">&times;</span>
+            <h2>Configuration</h2>
+            <label for="api-key">LLM API Key:</label>
+            <input type="text" id="api-key" placeholder="Enter your API key">
+            <button onclick="saveConfiguration()">Save</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
